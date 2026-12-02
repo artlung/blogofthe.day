@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 01 Dec 2026 00:09:26 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 00:09:36 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[nelson.cloud]]></title>
+            <description><![CDATA[Personal site of Nelson Figueroa. Writing about programming, cloud infrastructure, cybersecurity, and the tech industry.]]></description>
+            <link>https://nelson.cloud</link>
+            <guid isPermaLink="true">https://nelson.cloud</guid>
+            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[brennan.day]]></title>
             <description><![CDATA[An a11y-friendly 11ty site by Queer Métis author and FOSS web developer Brennan Kenneth Brown. Writings about tech, culture, and many other such things!]]></description>
@@ -1434,18 +1441,11 @@
             <pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[blog.rtwilson.com]]></title>
-            <description><![CDATA[Robin's Blog, covering geospatial analysis, satellite imaging, Python and more]]></description>
-            <link>https://blog.rtwilson.com</link>
-            <guid isPermaLink="true">https://blog.rtwilson.com</guid>
-            <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[nelson.cloud]]></title>
-            <description><![CDATA[Personal site of Nelson Figueroa. Writing about programming, cloud infrastructure, cybersecurity, and the tech industry.]]></description>
-            <link>https://nelson.cloud</link>
-            <guid isPermaLink="true">https://nelson.cloud</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[hamatti.org/blog]]></title>
+            <description><![CDATA[A blog about technology, communities and life with weekly posts.]]></description>
+            <link>https://hamatti.org/blog</link>
+            <guid isPermaLink="true">https://hamatti.org/blog</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
