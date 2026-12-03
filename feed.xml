@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 00:09:36 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:10:26 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[hamatti.org/blog]]></title>
+            <description><![CDATA[A blog about technology, communities and life with weekly posts.]]></description>
+            <link>https://hamatti.org/blog</link>
+            <guid isPermaLink="true">https://hamatti.org/blog</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[nelson.cloud]]></title>
             <description><![CDATA[Personal site of Nelson Figueroa. Writing about programming, cloud infrastructure, cybersecurity, and the tech industry.]]></description>
@@ -1434,18 +1441,10 @@
             <pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[candost.blog]]></title>
-            <description><![CDATA[Hunting timeless insights into humans and software and helping others on the way.]]></description>
-            <link>https://candost.blog</link>
-            <guid isPermaLink="true">https://candost.blog</guid>
-            <pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[hamatti.org/blog]]></title>
-            <description><![CDATA[A blog about technology, communities and life with weekly posts.]]></description>
-            <link>https://hamatti.org/blog</link>
-            <guid isPermaLink="true">https://hamatti.org/blog</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[tracydurnell.com]]></title>
+            <link>https://tracydurnell.com</link>
+            <guid isPermaLink="true">https://tracydurnell.com</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
