@@ -4,8 +4,14 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 03 Dec 2026 00:10:26 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 00:09:32 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[tracydurnell.com]]></title>
+            <link>https://tracydurnell.com</link>
+            <guid isPermaLink="true">https://tracydurnell.com</guid>
+            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[hamatti.org/blog]]></title>
             <description><![CDATA[A blog about technology, communities and life with weekly posts.]]></description>
@@ -1434,17 +1440,11 @@
             <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[zacharykai.net]]></title>
-            <description><![CDATA[Hi! I'm Zachary Kai. Avowed generalist, space fantasy writer, zinester, offbeat queer, and world traveler.]]></description>
-            <link>https://zacharykai.net</link>
-            <guid isPermaLink="true">https://zacharykai.net</guid>
-            <pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[tracydurnell.com]]></title>
-            <link>https://tracydurnell.com</link>
-            <guid isPermaLink="true">https://tracydurnell.com</guid>
-            <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[far.chickenkiller.com]]></title>
+            <description><![CDATA[English blog of a Muslim, a FOSS Developer, a Wikipedian, and a nerdy nerdful nerd playing Luanti CTF all the time]]></description>
+            <link>https://far.chickenkiller.com</link>
+            <guid isPermaLink="true">https://far.chickenkiller.com</guid>
+            <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
