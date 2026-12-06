@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 00:07:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 00:08:02 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[joshmuller.ca]]></title>
+            <description><![CDATA[Hi! I'm Josh Müller!👋🏻 I'm a Canadian living in Colombia. I write about tech, well-being, and making the world a better place!]]></description>
+            <link>https://joshmuller.ca</link>
+            <guid isPermaLink="true">https://joshmuller.ca</guid>
+            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[far.chickenkiller.com]]></title>
             <description><![CDATA[English blog of a Muslim, a FOSS Developer, a Wikipedian, and a nerdy nerdful nerd playing Luanti CTF all the time]]></description>
@@ -1440,11 +1447,11 @@
             <pubDate>Tue, 12 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[joshmuller.ca]]></title>
-            <description><![CDATA[Hi! I'm Josh Müller!👋🏻 I'm a Canadian living in Colombia. I write about tech, well-being, and making the world a better place!]]></description>
-            <link>https://joshmuller.ca</link>
-            <guid isPermaLink="true">https://joshmuller.ca</guid>
-            <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[curtisjones.com]]></title>
+            <description><![CDATA[God fearing, mountain climbing, software engineer.]]></description>
+            <link>https://curtisjones.com</link>
+            <guid isPermaLink="true">https://curtisjones.com</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
