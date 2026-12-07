@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 06 Dec 2026 00:08:02 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 00:07:53 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[curtisjones.com]]></title>
+            <description><![CDATA[God fearing, mountain climbing, software engineer.]]></description>
+            <link>https://curtisjones.com</link>
+            <guid isPermaLink="true">https://curtisjones.com</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[joshmuller.ca]]></title>
             <description><![CDATA[Hi! I'm Josh Müller!👋🏻 I'm a Canadian living in Colombia. I write about tech, well-being, and making the world a better place!]]></description>
@@ -1447,11 +1454,11 @@
             <pubDate>Tue, 12 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[curtisjones.com]]></title>
-            <description><![CDATA[God fearing, mountain climbing, software engineer.]]></description>
-            <link>https://curtisjones.com</link>
-            <guid isPermaLink="true">https://curtisjones.com</guid>
-            <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[burgeonlab.com]]></title>
+            <description><![CDATA[Home of a tech dabbler and serial hobbyist who's learning to integrate IndieWeb practices, covering topics like Hugo web dev, open source, tech how-tos, and more. Weeknotes included.]]></description>
+            <link>https://burgeonlab.com</link>
+            <guid isPermaLink="true">https://burgeonlab.com</guid>
+            <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
