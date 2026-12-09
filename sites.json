@@ -104,7 +104,8 @@
     "arielsym.blog",
     "dalliard.ch",
     "thingspool.net",
-    "waldo.vanderlore.de/blog/"
+    "waldo.vanderlore.de/blog/",
+    "victor42.eth.limo/post-en/"
   ],
   "descriptions": {
     "curtisjones.com": "God fearing, mountain climbing, software engineer.",
@@ -212,6 +213,7 @@
     "arielsym.blog": "I'm a writer and I like to write.",
     "dalliard.ch": "🇨🇭 swiss minimalist",
     "thingspool.net": "Essays on philosophy, game design, mathematics and programming.",
-    "waldo.vanderlore.de/blog/": "Waldo Vanderhaeghen in Berlin, writing about working with AI agents, product work and tracing his family history."
+    "waldo.vanderlore.de/blog/": "Waldo Vanderhaeghen in Berlin, writing about working with AI agents, product work and tracing his family history.",
+    "victor42.eth.limo/post-en/": "Independent personal blog by Victor42 covering AI agents, UI/UX & software design, travelogues, natural science, and systems thinking."
   }
 }
