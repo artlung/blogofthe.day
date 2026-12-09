@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 00:07:16 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:07:09 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[loucheleaves.com]]></title>
+            <description><![CDATA[An irregular journal of Thoughts, Stories, Ideas, and Recollections.]]></description>
+            <link>https://loucheleaves.com</link>
+            <guid isPermaLink="true">https://loucheleaves.com</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[burgeonlab.com]]></title>
             <description><![CDATA[Home of a tech dabbler and serial hobbyist who's learning to integrate IndieWeb practices, covering topics like Hugo web dev, open source, tech how-tos, and more. Weeknotes included.]]></description>
@@ -1447,18 +1454,11 @@
             <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[www.bentasker.co.uk]]></title>
-            <description><![CDATA[The personal site of Ben Tasker.]]></description>
-            <link>https://www.bentasker.co.uk</link>
-            <guid isPermaLink="true">https://www.bentasker.co.uk</guid>
-            <pubDate>Wed, 13 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[loucheleaves.com]]></title>
-            <description><![CDATA[An irregular journal of Thoughts, Stories, Ideas, and Recollections.]]></description>
-            <link>https://loucheleaves.com</link>
-            <guid isPermaLink="true">https://loucheleaves.com</guid>
-            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[mikebell.io]]></title>
+            <description><![CDATA[Mike Bell - Blog & Stuff, ramblings on tech, homelabs and geeky things. Remote DevOps engineer based in Manchester, UK.]]></description>
+            <link>https://mikebell.io</link>
+            <guid isPermaLink="true">https://mikebell.io</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
