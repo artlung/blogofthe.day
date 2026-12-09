@@ -64,6 +64,7 @@
     "www.maxwelljoslyn.com",
     "joshmuller.ca",
     "morgan.zoemp.be",
+    "blog.autoset.org/en/",
     "stefanbohacek.com/blog",
     "gerben.dev",
     "dominikhofer.me",
@@ -107,6 +108,7 @@
     "waldo.vanderlore.de/blog/"
   ],
   "descriptions": {
+        "blog.autoset.org/en/": "Eric Jo's personal blog on backend engineering, software architecture, and practical AI. English translations of his Korean originals, with AI assistance.",
     "curtisjones.com": "God fearing, mountain climbing, software engineer.",
     "theheirloomhistorian.com": "Sometimes a part of who we are can be found in what we keep and what we leave behind…",
     "far.chickenkiller.com": "English blog of a Muslim, a FOSS Developer, a Wikipedian, and a nerdy nerdful nerd playing Luanti CTF all the time",
