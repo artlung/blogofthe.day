@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 10 Dec 2026 00:08:53 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 00:08:45 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[blog.autoset.org/en/]]></title>
+            <description><![CDATA[Eric Jo's personal blog on backend engineering, software architecture, and practical AI. English translations of his Korean originals, with AI assistance.]]></description>
+            <link>https://blog.autoset.org/en/</link>
+            <guid isPermaLink="true">https://blog.autoset.org/en/</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[mikebell.io]]></title>
             <description><![CDATA[Mike Bell - Blog & Stuff, ramblings on tech, homelabs and geeky things. Remote DevOps engineer based in Manchester, UK.]]></description>
@@ -1461,11 +1468,11 @@
             <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[blog.autoset.org/en/]]></title>
-            <description><![CDATA[Eric Jo's personal blog on backend engineering, software architecture, and practical AI. English translations of his Korean originals, with AI assistance.]]></description>
-            <link>https://blog.autoset.org/en/</link>
-            <guid isPermaLink="true">https://blog.autoset.org/en/</guid>
-            <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[www.bentasker.co.uk]]></title>
+            <description><![CDATA[The personal site of Ben Tasker.]]></description>
+            <link>https://www.bentasker.co.uk</link>
+            <guid isPermaLink="true">https://www.bentasker.co.uk</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
