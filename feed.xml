@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 11 Dec 2026 00:08:45 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 00:08:24 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[www.bentasker.co.uk]]></title>
+            <description><![CDATA[The personal site of Ben Tasker.]]></description>
+            <link>https://www.bentasker.co.uk</link>
+            <guid isPermaLink="true">https://www.bentasker.co.uk</guid>
+            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[blog.autoset.org/en/]]></title>
             <description><![CDATA[Eric Jo's personal blog on backend engineering, software architecture, and practical AI. English translations of his Korean originals, with AI assistance.]]></description>
@@ -1468,11 +1475,11 @@
             <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[www.bentasker.co.uk]]></title>
-            <description><![CDATA[The personal site of Ben Tasker.]]></description>
-            <link>https://www.bentasker.co.uk</link>
-            <guid isPermaLink="true">https://www.bentasker.co.uk</guid>
-            <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[victor42.eth.limo/post-en/]]></title>
+            <description><![CDATA[Independent personal blog by Victor42 covering AI agents, UI/UX & software design, travelogues, natural science, and systems thinking.]]></description>
+            <link>https://victor42.eth.limo/post-en/</link>
+            <guid isPermaLink="true">https://victor42.eth.limo/post-en/</guid>
+            <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
