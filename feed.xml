@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 00:09:40 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 00:09:44 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[sloanime.si]]></title>
+            <description><![CDATA[Blog about Slovenian anime scene]]></description>
+            <link>https://sloanime.si</link>
+            <guid isPermaLink="true">https://sloanime.si</guid>
+            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[victor42.eth.limo/post-en/]]></title>
             <description><![CDATA[Independent personal blog by Victor42 covering AI agents, UI/UX & software design, travelogues, natural science, and systems thinking.]]></description>
@@ -1482,11 +1489,11 @@
             <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[sloanime.si]]></title>
-            <description><![CDATA[Blog about Slovenian anime scene]]></description>
-            <link>https://sloanime.si</link>
-            <guid isPermaLink="true">https://sloanime.si</guid>
-            <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[ast.rocks]]></title>
+            <description><![CDATA[Dmitry Sinev on software engineering, science fiction, cycling and travel.]]></description>
+            <link>https://ast.rocks</link>
+            <guid isPermaLink="true">https://ast.rocks</guid>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
