@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 15 Dec 2026 00:08:30 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 00:07:52 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[schafe-sind-bessere-rasenmaeher.de]]></title>
+            <description><![CDATA[A little bit of everything, mostly tech and videogames, but also some mindfulness, random thoughts and every now and then a short story.]]></description>
+            <link>https://schafe-sind-bessere-rasenmaeher.de</link>
+            <guid isPermaLink="true">https://schafe-sind-bessere-rasenmaeher.de</guid>
+            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[ast.rocks]]></title>
             <description><![CDATA[Dmitry Sinev on software engineering, science fiction, cycling and travel.]]></description>
@@ -1489,18 +1496,10 @@
             <pubDate>Fri, 15 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[reillyspitzfaden.com/blog]]></title>
-            <description><![CDATA[A blog about my personal interests, including composition and sound design; audio programming using Max/MSP, C++/JUCE, Rust, Python, and more; and web development and philosophy on the IndieWeb]]></description>
-            <link>https://reillyspitzfaden.com/blog</link>
-            <guid isPermaLink="true">https://reillyspitzfaden.com/blog</guid>
-            <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[schafe-sind-bessere-rasenmaeher.de]]></title>
-            <description><![CDATA[A little bit of everything, mostly tech and videogames, but also some mindfulness, random thoughts and every now and then a short story.]]></description>
-            <link>https://schafe-sind-bessere-rasenmaeher.de</link>
-            <guid isPermaLink="true">https://schafe-sind-bessere-rasenmaeher.de</guid>
-            <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[www.maxwelljoslyn.com]]></title>
+            <link>https://www.maxwelljoslyn.com</link>
+            <guid isPermaLink="true">https://www.maxwelljoslyn.com</guid>
+            <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
