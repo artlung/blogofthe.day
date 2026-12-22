@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 00:07:38 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 00:06:48 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[garrit.xyz]]></title>
+            <description><![CDATA[I'm Garrit, a generalist DevOps Engineer. On my blog, I ramble about software and tech-related topics. Check out my todos if you need inspiration for your next project!]]></description>
+            <link>https://garrit.xyz</link>
+            <guid isPermaLink="true">https://garrit.xyz</guid>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[criticalpolyamorist.com]]></title>
             <description><![CDATA[About indigenous, racial, and cultural politics related to open non-monogamy]]></description>
@@ -1495,11 +1502,11 @@
             <pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[garrit.xyz]]></title>
-            <description><![CDATA[I'm Garrit, a generalist DevOps Engineer. On my blog, I ramble about software and tech-related topics. Check out my todos if you need inspiration for your next project!]]></description>
-            <link>https://garrit.xyz</link>
-            <guid isPermaLink="true">https://garrit.xyz</guid>
-            <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[tudeseo.pages.dev]]></title>
+            <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
+            <link>https://tudeseo.pages.dev</link>
+            <guid isPermaLink="true">https://tudeseo.pages.dev</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
