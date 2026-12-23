@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 00:06:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 00:06:12 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[tudeseo.pages.dev]]></title>
+            <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
+            <link>https://tudeseo.pages.dev</link>
+            <guid isPermaLink="true">https://tudeseo.pages.dev</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[garrit.xyz]]></title>
             <description><![CDATA[I'm Garrit, a generalist DevOps Engineer. On my blog, I ramble about software and tech-related topics. Check out my todos if you need inspiration for your next project!]]></description>
@@ -36,7 +43,6 @@
         </item>
         <item>
             <title><![CDATA[toninotes.cc]]></title>
-            <description><![CDATA[A text-first blog about digital publishing, creator workflows, useful tooling, internet ownership, automation that actually helps, and the infrastructure behind sustainable online work.]]></description>
             <link>https://toninotes.cc</link>
             <guid isPermaLink="true">https://toninotes.cc</guid>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
@@ -173,7 +179,6 @@
         </item>
         <item>
             <title><![CDATA[toninotes.cc]]></title>
-            <description><![CDATA[A text-first blog about digital publishing, creator workflows, useful tooling, internet ownership, automation that actually helps, and the infrastructure behind sustainable online work.]]></description>
             <link>https://toninotes.cc</link>
             <guid isPermaLink="true">https://toninotes.cc</guid>
             <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
@@ -428,7 +433,6 @@
         </item>
         <item>
             <title><![CDATA[toninotes.cc]]></title>
-            <description><![CDATA[A text-first blog about digital publishing, creator workflows, useful tooling, internet ownership, automation that actually helps, and the infrastructure behind sustainable online work.]]></description>
             <link>https://toninotes.cc</link>
             <guid isPermaLink="true">https://toninotes.cc</guid>
             <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
@@ -762,7 +766,6 @@
         </item>
         <item>
             <title><![CDATA[toninotes.cc]]></title>
-            <description><![CDATA[A text-first blog about digital publishing, creator workflows, useful tooling, internet ownership, automation that actually helps, and the infrastructure behind sustainable online work.]]></description>
             <link>https://toninotes.cc</link>
             <guid isPermaLink="true">https://toninotes.cc</guid>
             <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
@@ -1495,18 +1498,11 @@
             <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[mythcreants.com]]></title>
-            <description><![CDATA[Fiction writing]]></description>
-            <link>https://mythcreants.com</link>
-            <guid isPermaLink="true">https://mythcreants.com</guid>
-            <pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[tudeseo.pages.dev]]></title>
-            <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
-            <link>https://tudeseo.pages.dev</link>
-            <guid isPermaLink="true">https://tudeseo.pages.dev</guid>
-            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[pcarrier.com]]></title>
+            <description><![CDATA[Personal website and forest of links]]></description>
+            <link>https://pcarrier.com</link>
+            <guid isPermaLink="true">https://pcarrier.com</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
