@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 00:06:12 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 00:06:37 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[pcarrier.com]]></title>
+            <description><![CDATA[Personal website and forest of links]]></description>
+            <link>https://pcarrier.com</link>
+            <guid isPermaLink="true">https://pcarrier.com</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[tudeseo.pages.dev]]></title>
             <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
@@ -1491,18 +1498,11 @@
             <pubDate>Fri, 22 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[roadlessread.com]]></title>
-            <description><![CDATA[Zachary Kai's book blog: with links, recommendations, lists, and esoterica.]]></description>
-            <link>https://roadlessread.com</link>
-            <guid isPermaLink="true">https://roadlessread.com</guid>
-            <pubDate>Thu, 21 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[pcarrier.com]]></title>
-            <description><![CDATA[Personal website and forest of links]]></description>
-            <link>https://pcarrier.com</link>
-            <guid isPermaLink="true">https://pcarrier.com</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[dominikhofer.me]]></title>
+            <description><![CDATA[Curious. Creative. Coder. That’s me, Dominik :) I like to learn & understand more about the world we live in. While coming up with cool ideas & designing beautiful things. And bringing them to life with fancy symbols.]]></description>
+            <link>https://dominikhofer.me</link>
+            <guid isPermaLink="true">https://dominikhofer.me</guid>
+            <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
