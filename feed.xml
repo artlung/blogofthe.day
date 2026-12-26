@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 25 Dec 2026 00:06:35 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 00:06:15 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[boffosocko.com]]></title>
+            <description><![CDATA[A digital commonplace book on education, IndieWeb, mathematics, information theory, biology, history, economics, humanities, note taking & related topics.]]></description>
+            <link>https://boffosocko.com</link>
+            <guid isPermaLink="true">https://boffosocko.com</guid>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[dominikhofer.me]]></title>
             <description><![CDATA[Curious. Creative. Coder. That’s me, Dominik :) I like to learn & understand more about the world we live in. While coming up with cool ideas & designing beautiful things. And bringing them to life with fancy symbols.]]></description>
@@ -1491,18 +1498,11 @@
             <pubDate>Sun, 24 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[sarahspiekermann.com]]></title>
-            <description><![CDATA[From professor one of whose topics is ethical technology]]></description>
-            <link>https://sarahspiekermann.com</link>
-            <guid isPermaLink="true">https://sarahspiekermann.com</guid>
-            <pubDate>Sat, 23 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[boffosocko.com]]></title>
-            <description><![CDATA[A digital commonplace book on education, IndieWeb, mathematics, information theory, biology, history, economics, humanities, note taking & related topics.]]></description>
-            <link>https://boffosocko.com</link>
-            <guid isPermaLink="true">https://boffosocko.com</guid>
-            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[tudeseo.pages.dev]]></title>
+            <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
+            <link>https://tudeseo.pages.dev</link>
+            <guid isPermaLink="true">https://tudeseo.pages.dev</guid>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
