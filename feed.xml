@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 00:07:32 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 00:07:36 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[sarahspiekermann.com]]></title>
+            <description><![CDATA[From professor one of whose topics is ethical technology]]></description>
+            <link>https://sarahspiekermann.com</link>
+            <guid isPermaLink="true">https://sarahspiekermann.com</guid>
+            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[tudeseo.pages.dev]]></title>
             <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
@@ -1491,18 +1498,11 @@
             <pubDate>Tue, 26 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[insidemordecai.com]]></title>
-            <description><![CDATA[Broadcasting from Kenya, this is my personal blog where tech collides with musings on life, culture, and the occasional rabbit home.]]></description>
-            <link>https://insidemordecai.com</link>
-            <guid isPermaLink="true">https://insidemordecai.com</guid>
-            <pubDate>Mon, 25 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[sarahspiekermann.com]]></title>
-            <description><![CDATA[From professor one of whose topics is ethical technology]]></description>
-            <link>https://sarahspiekermann.com</link>
-            <guid isPermaLink="true">https://sarahspiekermann.com</guid>
-            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[thamara.co.uk]]></title>
+            <description><![CDATA[The personal website of Thamara Kandabada, showcasing writing, interests, hobbies, and history.]]></description>
+            <link>https://thamara.co.uk</link>
+            <guid isPermaLink="true">https://thamara.co.uk</guid>
+            <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
