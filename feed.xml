@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 00:06:41 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 00:06:17 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[tudeseo.pages.dev]]></title>
+            <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
+            <link>https://tudeseo.pages.dev</link>
+            <guid isPermaLink="true">https://tudeseo.pages.dev</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[insidemordecai.com]]></title>
             <description><![CDATA[Broadcasting from Kenya, this is my personal blog where tech collides with musings on life, culture, and the occasional rabbit home.]]></description>
@@ -1488,18 +1495,11 @@
             <pubDate>Fri, 29 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[blog.rtwilson.com]]></title>
-            <description><![CDATA[Robin's Blog, covering geospatial analysis, satellite imaging, Python and more]]></description>
-            <link>https://blog.rtwilson.com</link>
-            <guid isPermaLink="true">https://blog.rtwilson.com</guid>
-            <pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[tudeseo.pages.dev]]></title>
-            <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
-            <link>https://tudeseo.pages.dev</link>
-            <guid isPermaLink="true">https://tudeseo.pages.dev</guid>
-            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[nineteenteen.blogspot.com]]></title>
+            <description><![CDATA[19th century history]]></description>
+            <link>https://nineteenteen.blogspot.com</link>
+            <guid isPermaLink="true">https://nineteenteen.blogspot.com</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
