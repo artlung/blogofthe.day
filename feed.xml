@@ -4,8 +4,15 @@
         <description><![CDATA[Blog of the .Day]]></description>
         <link>https://blogofthe.day</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 00:06:17 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 00:07:44 GMT</lastBuildDate>
         <atom:link href="https://blogofthe.day/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[nineteenteen.blogspot.com]]></title>
+            <description><![CDATA[19th century history]]></description>
+            <link>https://nineteenteen.blogspot.com</link>
+            <guid isPermaLink="true">https://nineteenteen.blogspot.com</guid>
+            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[tudeseo.pages.dev]]></title>
             <description><![CDATA[Imaginations, experiences and explorations of the world around me]]></description>
@@ -1488,18 +1495,11 @@
             <pubDate>Sat, 30 May 2026 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[peterspath.net]]></title>
-            <description><![CDATA[Peter's Path is my personal endeavour to live a life of purpose through hiking, walking, and embracing the beauty of nature, faith, and ideas.]]></description>
-            <link>https://peterspath.net</link>
-            <guid isPermaLink="true">https://peterspath.net</guid>
-            <pubDate>Fri, 29 May 2026 00:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[nineteenteen.blogspot.com]]></title>
-            <description><![CDATA[19th century history]]></description>
-            <link>https://nineteenteen.blogspot.com</link>
-            <guid isPermaLink="true">https://nineteenteen.blogspot.com</guid>
-            <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+            <title><![CDATA[ryanlynch.me]]></title>
+            <description><![CDATA[Writing about software engineering, AI, home automation, and whatever else I'm thinking about. A bonus second brain where you can see what I'm working on in real-time.]]></description>
+            <link>https://ryanlynch.me</link>
+            <guid isPermaLink="true">https://ryanlynch.me</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
